@@ -670,3 +670,21 @@ Layout
 
 Licence
 - [ ] Each file in `components/fx/` has the source/origin header. The repo is a product, not a template/kit, so Aceternity's and React Bits' terms are met; do not publish `components/fx/` as a standalone package.
+
+## 2026-12 restyle: Landing Health-inspired visual language
+
+Inspiration only (layout rhythm, type scale, colour mood); no logo, copy, imagery or assets were taken.
+The usability work above is unchanged. What changed is the visual layer:
+
+- Colour: navy ink `#0c0e32`; white page with pale blue-grey `tint` (`#eef5f9`, strong `#dcebf4`) for
+  secondary buttons, selected rows and tinted sections; one orange accent (`brand-500` `#ea652b`) for calls to
+  action, always with ink text (5.7:1), never white. `brand-600`+ are safe as text on white. Selection states
+  (stepper, segmented control, choice cards) use solid ink. `signal` blue (`#3f6fd1`) is for data marks only.
+- Type: Geist Sans (OFL, self-hosted via the `geist` package). Headings weight 500 with tight tracking;
+  big numerals for key figures.
+- Shape: small radii on controls (`rounded-lg` = 6px), 12px cards, 32px (`rounded-3xl`) section and panel corners.
+  Hairline `ring-line` borders instead of shadows.
+- Links: ink text with an orange underline.
+- Decoration: `components/fx/Arcs.tsx` (concentric outline rings) only on dark ink panels: the auth side
+  panel and the landing call to action. The Aurora background is no longer used.
+- Public landing page at `/` (signed-out visitors only; middleware still sends signed-in users to `/dashboard`).

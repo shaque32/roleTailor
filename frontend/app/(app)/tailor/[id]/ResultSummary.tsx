@@ -104,7 +104,7 @@ export function ResultSummary({
             aria-label={`ATS match: ${beforeAts !== null ? `before ${formatScore(beforeAts)}, after ` : ""}${formatScore(ats)}`}
           >
             {ats === null ? (
-              <span className="text-5xl font-semibold text-ink-muted">—</span>
+              <span className="text-5xl font-medium tracking-tight text-ink-muted">—</span>
             ) : (
               <>
                 {beforeAts !== null && (
@@ -116,7 +116,7 @@ export function ResultSummary({
                   </>
                 )}
                 <span aria-hidden>
-                  <CountUp from={beforeAts ?? 0} to={Math.round(ats)} className="text-5xl font-semibold" />
+                  <CountUp from={beforeAts ?? 0} to={Math.round(ats)} className="text-5xl font-medium tracking-tight" />
                 </span>
                 {delta !== null && delta > 0 && <Badge tone="green">+{delta}</Badge>}
               </>

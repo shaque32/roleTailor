@@ -165,7 +165,7 @@ export function TailorForm({ initialVersionId, defaultPageLimit = 2 }: { initial
   if (!list.length) {
     return (
       <div className="rounded-lg bg-surface-sunken px-5 py-6 text-center">
-        <h2 className="text-base font-semibold">Add a resume first</h2>
+        <h2 className="text-base font-medium">Add a resume first</h2>
         <p className="mt-1 text-sm text-ink-muted">Tailoring starts from a resume you already have, or one you build here.</p>
         <div className="mt-4 flex flex-wrap justify-center gap-2">
           <ButtonLink href="/resumes">Upload a resume</ButtonLink>
@@ -289,7 +289,7 @@ export function TailorForm({ initialVersionId, defaultPageLimit = 2 }: { initial
                       {isLatest ? `Using the latest version (v${selected?.version_number}).` : `Using ${versionLabel}.`}
                     </p>
                     {versions.length > 1 && !pickVersion && (
-                      <Button variant="ghost" size="sm" className="!text-brand-700" onClick={() => setPickVersion(true)}>
+                      <Button variant="ghost" size="sm" className="!text-ink underline decoration-brand-500 decoration-2 underline-offset-4" onClick={() => setPickVersion(true)}>
                         Pick an older version
                       </Button>
                     )}

@@ -3,7 +3,7 @@ import { cx } from "@/lib/format";
 
 type Tone = "info" | "warning" | "error" | "success";
 const styles: Record<Tone, string> = {
-  info: "bg-brand-50 text-brand-800",
+  info: "bg-tint text-ink",
   warning: "bg-amber-50 text-amber-900",
   error: "bg-red-50 text-red-800",
   success: "bg-emerald-50 text-emerald-800",

@@ -80,7 +80,7 @@ export function ResumeUpload({ onUploaded, submitLabel = "Upload resume" }: { on
     { id: "text", label: "Paste text" },
   ] as const;
   const toggle = (
-    <div role="group" aria-label="How to add your resume" className="inline-flex rounded-md border border-slate-300 bg-white p-0.5">
+    <div role="group" aria-label="How to add your resume" className="inline-flex rounded-md border border-line-field/60 bg-white p-0.5">
       {tabs.map((t) => (
         <button
           key={t.id}
@@ -89,7 +89,7 @@ export function ResumeUpload({ onUploaded, submitLabel = "Upload resume" }: { on
           onClick={() => switchMode(t.id)}
           className={cx(
             "rounded px-3 py-1.5 text-sm font-medium transition-colors",
-            mode === t.id ? "bg-brand-50 text-brand-700" : "text-ink-muted hover:text-ink",
+            mode === t.id ? "bg-tint-strong font-medium text-ink" : "text-ink-muted hover:text-ink",
           )}
         >
           {t.label}
@@ -140,7 +140,7 @@ export function ResumeUpload({ onUploaded, submitLabel = "Upload resume" }: { on
         }}
         className={cx(
           "flex flex-col items-center justify-center rounded-lg border-2 border-dashed px-6 py-10 text-center transition-colors",
-          drag ? "border-brand-500 bg-brand-50" : "border-slate-300 bg-white",
+          drag ? "border-brand-500 bg-brand-50" : "border-line-field/60 bg-white",
         )}
       >
         <FileUp className="h-8 w-8 text-ink-faint" aria-hidden />

@@ -1,7 +1,7 @@
 import { cx } from "@/lib/format";
 
 const variants = {
-  raised: "rounded-xl bg-white shadow-card ring-1 ring-slate-900/5",
+  raised: "rounded-xl bg-white shadow-card ring-1 ring-line",
   flat: "rounded-xl bg-white ring-1 ring-line",
   sunken: "rounded-xl bg-surface-sunken",
 };
@@ -24,7 +24,7 @@ export function CardHeader({ title, description, action }: { title: React.ReactN
   return (
     <div className="flex flex-wrap items-start justify-between gap-3 px-5 pb-0 pt-5 sm:px-6 sm:pt-6">
       <div>
-        <h2 className="text-lg font-semibold text-ink">{title}</h2>
+        <h2 className="text-lg font-medium text-ink">{title}</h2>
         {description && <p className="mt-1 text-sm text-ink-muted">{description}</p>}
       </div>
       {action}
@@ -57,7 +57,7 @@ export function Section({
     <section id={id} aria-labelledby={headingId} className={className}>
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h2 id={headingId} className="text-lg font-semibold text-ink">
+          <h2 id={headingId} className="text-lg font-medium text-ink">
             {title}
           </h2>
           {description && <p className="mt-1 text-sm text-ink-muted">{description}</p>}

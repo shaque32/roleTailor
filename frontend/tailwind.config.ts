@@ -4,30 +4,38 @@ const config: Config = {
   content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}", "./lib/**/*.{ts,tsx}"],
   theme: {
     extend: {
+      // Palette after the Landing Health-inspired restyle: deep navy ink, white and pale blue-grey surfaces,
+      // one warm orange accent for calls to action, and a quiet blue for data marks. Contrast notes are on white.
       colors: {
-        // ink.faint darkened from #94a3b8 (2.6:1, fails AA) to #5b6779 (5.6:1 on white)
-        ink: { DEFAULT: "#0f172a", muted: "#475569", faint: "#5b6779" },
+        ink: { DEFAULT: "#0c0e32", muted: "#494a65", faint: "#5d5f7a" }, // 18.7:1, 8.6:1, 6.2:1
+        // Orange accent. 500 is the CTA fill and carries ink text (5.7:1), never white. 600+ are safe as text on white.
         brand: {
-          50: "#eef4ff",
-          100: "#dbe6fe",
-          200: "#bfd0fd",
-          300: "#93adf8",
-          400: "#5f84ea",
-          500: "#3b63d9",
-          600: "#2f50b8",
-          700: "#263f91",
-          800: "#1e3272",
+          50: "#fdf3ee",
+          100: "#fbe4d7",
+          200: "#f7c6ab",
+          300: "#f3a57e",
+          400: "#f07a45",
+          500: "#ea652b",
+          600: "#c4501d", // 4.65:1
+          700: "#a4471e", // 6.0:1
+          800: "#7f3716",
         },
-        surface: { DEFAULT: "#ffffff", page: "#f6f7fb", sunken: "#f1f4f9" },
-        line: { DEFAULT: "#e5e9f0", field: "#8590a2" }, // field = 3.2:1 on white (WCAG 1.4.11)
+        // Pale blue-grey used for tinted sections, secondary buttons and selected rows.
+        tint: { DEFAULT: "#eef5f9", strong: "#dcebf4" },
+        signal: { DEFAULT: "#3f6fd1", soft: "#dce6f8" }, // quiet blue for charts and progress marks (4.8:1)
+        surface: { DEFAULT: "#ffffff", page: "#ffffff", sunken: "#eef5f9" },
+        line: { DEFAULT: "#e2e2e8", field: "#85869b" }, // field = 3.6:1 on white (WCAG 1.4.11)
       },
-      fontFamily: { sans: ["ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "sans-serif"] },
-      // Global softening. Files we may not edit (ResumeUpload, BillingCard) pick this up for free.
-      borderRadius: { md: "0.625rem", lg: "0.875rem", xl: "1.125rem", "2xl": "1.5rem" },
+      fontFamily: {
+        sans: ["var(--font-geist-sans)", "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "sans-serif"],
+      },
+      // Crisper corners than the first redesign: small radii on controls, larger only on sections and dialogs.
+      borderRadius: { md: "0.25rem", lg: "0.375rem", xl: "0.75rem", "2xl": "1rem", "3xl": "2rem" },
       boxShadow: {
-        card: "0 1px 2px rgb(15 23 42 / 0.04), 0 4px 16px -4px rgb(15 23 42 / 0.08)",
-        pop: "0 2px 6px rgb(15 23 42 / 0.06), 0 12px 32px -8px rgb(15 23 42 / 0.18)",
+        card: "0 1px 2px rgb(12 14 50 / 0.04)",
+        pop: "0 2px 6px rgb(12 14 50 / 0.06), 0 16px 40px -12px rgb(12 14 50 / 0.18)",
       },
+      letterSpacing: { tightest: "-0.025em" },
       keyframes: {
         aurora: { from: { backgroundPosition: "50% 50%, 50% 50%" }, to: { backgroundPosition: "350% 50%, 350% 50%" } },
         shine: { "0%": { backgroundPosition: "100% 0" }, "100%": { backgroundPosition: "-100% 0" } },

@@ -113,7 +113,7 @@ export function PaymentDialog({
                 },
               ] as const
             ).map((o) => (
-              <SpotlightCard key={o.mode} className={cx("h-full", checkoutStarted === o.mode && "!ring-2 !ring-brand-500")}>
+              <SpotlightCard key={o.mode} className={cx("h-full", checkoutStarted === o.mode && "!ring-2 !ring-ink")}>
                 <button
                   type="button"
                   onClick={() => checkout(o.mode)}
@@ -121,15 +121,15 @@ export function PaymentDialog({
                   className={cx("block h-full w-full rounded-xl p-4 text-left disabled:cursor-not-allowed disabled:opacity-60", focusRing)}
                 >
                   <span className="flex items-start justify-between gap-2">
-                    <span className="grid h-10 w-10 place-items-center rounded-lg bg-brand-50 text-brand-600">
+                    <span className="grid h-10 w-10 place-items-center rounded-lg bg-tint text-ink">
                       <o.icon className="h-5 w-5" aria-hidden />
                     </span>
                     {o.best && <Badge tone="brand">Best value</Badge>}
                   </span>
                   <span className="mt-3 block text-sm font-semibold">{o.title}</span>
-                  <span className="block text-2xl font-semibold">{o.price}</span>
+                  <span className="block text-2xl font-medium tracking-tight">{o.price}</span>
                   <span className="mt-1 block text-sm text-ink-muted">{o.body}</span>
-                  <span className="mt-3 inline-flex items-center gap-1 rounded-full bg-brand-50 px-3 py-1 text-xs font-medium text-brand-700">
+                  <span className="mt-3 inline-flex items-center gap-1 rounded-full bg-tint-strong px-3 py-1 text-xs font-medium text-ink">
                     {busy === o.mode ? "Opening checkout…" : "Secure checkout"} <ExternalLink className="h-3 w-3" aria-hidden />
                   </span>
                 </button>

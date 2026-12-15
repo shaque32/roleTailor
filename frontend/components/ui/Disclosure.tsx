@@ -18,7 +18,7 @@ export function Disclosure({
     <details open={defaultOpen} className={cx("group", className)}>
       <summary
         className={cx(
-          "inline-flex min-h-9 cursor-pointer list-none items-center gap-1.5 rounded-md text-sm font-medium text-brand-700 hover:text-brand-800 [&::-webkit-details-marker]:hidden",
+          "inline-flex min-h-9 cursor-pointer list-none items-center gap-1.5 rounded-md text-sm font-medium text-ink underline decoration-brand-500 decoration-2 underline-offset-4 hover:decoration-ink [&::-webkit-details-marker]:hidden",
           focusRing,
         )}
       >

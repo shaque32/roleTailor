@@ -6,7 +6,7 @@ import { useResource } from "@/lib/hooks";
 import { cx } from "@/lib/format";
 import { Badge, Skeleton, focusRing } from "@/components/ui";
 
-const pillClass = "inline-flex items-center gap-3 rounded-full bg-white px-4 py-2 text-sm shadow-card ring-1 ring-slate-900/5";
+const pillClass = "inline-flex items-center gap-3 rounded-full bg-white px-4 py-2 text-sm ring-1 ring-line";
 
 /** Small credit usage indicator from /billing/status. */
 export function BillingMeter() {

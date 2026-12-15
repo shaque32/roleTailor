@@ -6,7 +6,7 @@
  * React Bits © David Haz, MIT + Commons Clause (see ./LICENSES.md)
  * Vendored: 2026-11-25. Local changes:
  *  - Named export `ShinyText` (upstream: default export); `cx()` replaces template-string class joining.
- *  - Light theme defaults: `color` = ink #0f172a, `shineColor` = brand-500 #3b63d9 (5.3:1 on white), so every
+ *  - Light theme defaults: `color` = ink #0c0e32, `shineColor` = signal #3f6fd1 (4.8:1 on white), so every
  *    frame of the sweep is AA on a white surface (the gamma blend only mixes between those two colours).
  *  - `speed` default 3 (seconds per sweep, as the previous local version); `trigger` removed (always loops).
  *  - Reduced motion: no sweep and no rAF loop is ever started (upstream still ran one sweep); also reacts to
@@ -27,7 +27,7 @@ export interface ShinyTextProps {
   children?: ReactNode;
   /** Base text colour. Default: ink. */
   color?: string;
-  /** Colour of the moving highlight. Default: brand-500. */
+  /** Colour of the moving highlight. Default: signal blue. */
   shineColor?: string;
   /** Seconds per sweep. Default 3. */
   speed?: number;
@@ -101,8 +101,8 @@ const blend = (from: Rgba, to: Rgba, amount: number) => {
 export function ShinyText({
   text,
   children,
-  color = "#0f172a",
-  shineColor = "#3b63d9",
+  color = "#0c0e32",
+  shineColor = "#3f6fd1",
   speed = 3,
   delay = 0,
   angle = 120,

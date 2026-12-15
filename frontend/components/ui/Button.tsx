@@ -13,13 +13,13 @@ const base = cx(
   focusRing,
 );
 const variants: Record<Variant, string> = {
-  primary: "bg-brand-600 text-white hover:bg-brand-700",
-  secondary: "border border-line bg-white text-ink shadow-sm hover:bg-surface-sunken",
-  soft: "bg-brand-50 text-brand-700 hover:bg-brand-100",
-  ghost: "text-ink-muted hover:bg-surface-sunken hover:text-ink",
+  primary: "bg-brand-500 text-ink hover:bg-brand-400",
+  secondary: "border border-line-field/60 bg-white text-ink hover:border-ink-faint hover:bg-tint",
+  soft: "bg-tint-strong text-ink hover:bg-[#cfe2ee]",
+  ghost: "text-ink-muted hover:bg-tint hover:text-ink",
   danger: "bg-red-600 text-white hover:bg-red-700",
 };
-const sizes: Record<Size, string> = { sm: "h-9 px-3 text-sm", md: "h-11 px-4 text-sm", lg: "h-12 px-6 text-base" };
+const sizes: Record<Size, string> = { sm: "h-9 px-3 text-sm", md: "h-11 px-5 text-[0.9375rem]", lg: "h-12 px-6 text-base" };
 
 export function buttonClass(variant: Variant = "primary", size: Size = "md", className?: string) {
   return cx(base, variants[variant], sizes[size], className);

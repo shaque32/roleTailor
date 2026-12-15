@@ -12,7 +12,12 @@ body {
 
 @layer base {
   ::selection {
-    background: #dbe6fe;
+    background: #fbe4d7;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-medium tracking-tight;
   }
   input[type="date"] {
     min-height: 3rem;

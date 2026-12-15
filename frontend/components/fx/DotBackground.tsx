@@ -12,7 +12,7 @@ export function DotBackground({ fade, className }: { fade?: boolean; className?:
     <div
       aria-hidden
       className={cx(
-        "pointer-events-none absolute inset-0 [background-size:20px_20px] [background-image:radial-gradient(#d4d9e3_1px,transparent_1px)]",
+        "pointer-events-none absolute inset-0 [background-size:20px_20px] [background-image:radial-gradient(#d3dce6_1px,transparent_1px)]",
         fade && "[mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]",
         className,
       )}

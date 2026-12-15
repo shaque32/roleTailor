@@ -42,7 +42,7 @@ export function AppNav() {
   return (
     <>
       <header className="sticky top-0 z-40 border-b border-line bg-white/90 backdrop-blur">
-        <div className="mx-auto flex h-16 max-w-5xl items-center gap-6 px-4 sm:px-6">
+        <div className="mx-auto flex h-16 max-w-6xl items-center gap-6 px-4 sm:px-6">
           <Logo />
           <nav aria-label="Main" className="hidden md:block">
             <ul className="flex items-center gap-1">
@@ -52,8 +52,8 @@ export function AppNav() {
                     href={l.href}
                     aria-current={isActive(l.href) ? "page" : undefined}
                     className={cx(
-                      "rounded-lg px-3 py-2 text-sm transition-colors",
-                      isActive(l.href) ? "bg-brand-50 font-medium text-brand-700" : "text-ink-muted hover:bg-surface-sunken hover:text-ink",
+                      "rounded-md px-3 py-2 text-sm transition-colors",
+                      isActive(l.href) ? "bg-tint font-medium text-ink" : "font-medium text-ink-muted hover:bg-tint hover:text-ink",
                       focusRing,
                     )}
                   >
@@ -93,13 +93,13 @@ export function AppNav() {
                   aria-current={active ? "page" : undefined}
                   className={cx(
                     "flex h-14 flex-col items-center justify-center gap-0.5 text-xs",
-                    active ? "text-brand-700" : "text-ink-muted",
+                    active ? "font-medium text-ink" : "text-ink-muted",
                     focusRing,
                     "focus-visible:ring-inset focus-visible:ring-offset-0",
                   )}
                 >
                   {t.primary ? (
-                    <span className="grid h-11 w-11 place-items-center rounded-full bg-brand-600 text-white shadow-card">
+                    <span className="grid h-11 w-11 place-items-center rounded-full bg-brand-500 text-ink">
                       <t.icon className="h-5 w-5" aria-hidden />
                       <span className="sr-only">{t.label}</span>
                     </span>

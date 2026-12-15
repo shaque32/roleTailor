@@ -33,7 +33,7 @@ export function Onboarding() {
     headingRef.current?.focus();
   }, [step]);
 
-  const h1 = "text-3xl font-semibold tracking-tight focus:outline-none";
+  const h1 = "text-3xl sm:text-4xl font-medium tracking-tight focus:outline-none";
 
   return (
     <div>

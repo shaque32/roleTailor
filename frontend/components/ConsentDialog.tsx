@@ -35,7 +35,7 @@ export function ConsentPoints({ compact }: { compact?: boolean }) {
     <ul className="space-y-5">
       {POINTS.map((p) => (
         <li key={p.title} className="flex gap-4">
-          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-brand-50 text-brand-600">
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-tint text-ink">
             <p.icon className="h-5 w-5" aria-hidden />
           </span>
           <div>

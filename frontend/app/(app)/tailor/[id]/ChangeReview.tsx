@@ -258,7 +258,7 @@ export function ChangeReview({
 
       <div id="iterate" className="mt-6 scroll-mt-24">
         <Card variant="sunken" className="p-5">
-          <h3 className="text-base font-semibold">Not quite right?</h3>
+          <h3 className="text-base font-medium">Not quite right?</h3>
           <p className="mt-1 text-sm text-ink-muted">
             {selected.size > 0
               ? `We'll rewrite the ${selected.size} change${selected.size === 1 ? "" : "s"} you selected.`

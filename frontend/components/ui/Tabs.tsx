@@ -64,7 +64,7 @@ export function Tabs({
               onKeyDown={(e) => onKeyDown(e, i)}
               className={cx(
                 "-mb-px inline-flex h-11 items-center gap-2 rounded-t-lg border-b-2 px-4 text-sm transition-colors",
-                selected ? "border-brand-600 font-medium text-ink" : "border-transparent text-ink-muted hover:text-ink",
+                selected ? "border-brand-500 font-medium text-ink" : "border-transparent text-ink-muted hover:text-ink",
                 focusRing,
               )}
             >

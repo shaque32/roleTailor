@@ -39,7 +39,7 @@ export function VersionList({ resumeId, onRestored }: { resumeId: string; onRest
           <span className="text-ink-muted">{formatDate(v.created_at, { dateStyle: "medium", timeStyle: "short" })}</span>
           {i === 0 && <Badge tone="green">Current</Badge>}
           <span className="ml-auto flex items-center gap-1">
-            <Link href={`/resumes/${resumeId}?version=${v.id}`} className={cx("rounded px-2 py-2 text-brand-700 hover:underline", focusRing)}>
+            <Link href={`/resumes/${resumeId}?version=${v.id}`} className={cx("rounded px-2 py-2 font-medium text-ink underline decoration-brand-500 decoration-2 underline-offset-4 hover:decoration-ink", focusRing)}>
               View
             </Link>
             {i > 0 && (
