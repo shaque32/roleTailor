@@ -93,7 +93,7 @@ export function Resumes() {
               <Card>
                 <div className="flex flex-col gap-4 p-4 sm:flex-row sm:items-center sm:p-5">
                   <div className="flex min-w-0 flex-1 items-center gap-4">
-                    <div className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-brand-50 text-brand-600" aria-hidden>
+                    <div className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-tint text-ink" aria-hidden>
                       <FileText className="h-5 w-5" />
                     </div>
                     <div className="min-w-0 flex-1">

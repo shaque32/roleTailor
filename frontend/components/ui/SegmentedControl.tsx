@@ -24,7 +24,7 @@ export interface SegmentedControlProps<V extends string = string> {
   className?: string;
 }
 
-const focus = "peer-focus-visible:ring-2 peer-focus-visible:ring-brand-500 peer-focus-visible:ring-offset-2 peer-focus-visible:relative peer-focus-visible:z-10";
+const focus = "peer-focus-visible:ring-2 peer-focus-visible:ring-brand-700 peer-focus-visible:ring-offset-2 peer-focus-visible:relative peer-focus-visible:z-10";
 
 /** Short, mutually exclusive options (and filter chips). Native radios: arrow keys, one tab stop and FormData for free. */
 export function SegmentedControl<V extends string = string>({
@@ -68,7 +68,7 @@ export function SegmentedControl<V extends string = string>({
           h,
           focus,
           chips
-            ? "rounded-full px-3.5 bg-white ring-1 ring-line text-ink-muted hover:text-ink peer-checked:bg-brand-600 peer-checked:text-white peer-checked:ring-brand-600 peer-checked:hover:text-white"
+            ? "rounded-full px-3.5 bg-white ring-1 ring-line text-ink-muted hover:text-ink peer-checked:bg-ink peer-checked:text-white peer-checked:ring-ink peer-checked:hover:text-white"
             : "w-full rounded-md px-3.5 text-ink-muted hover:text-ink peer-checked:bg-white peer-checked:font-medium peer-checked:text-ink peer-checked:shadow-sm",
         )}
       >

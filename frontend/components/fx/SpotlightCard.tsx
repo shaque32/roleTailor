@@ -12,7 +12,7 @@
  *    glow layers are absolutely positioned behind the content and carry their own rounded-[inherit] radius.
  *  - `spotlightColor` keeps its meaning: the full colour of the spotlight centre including its alpha (default
  *    rgba(59, 99, 217, 0.12)); so `intensity` defaults to 1 and the light-theme 0.28 fill factor is dropped.
- *  - New optional `glowColor` (default brand-500) tints the thin edge highlight; `borderGlow` default 0.35.
+ *  - New optional `glowColor` (default brand-500, orange) tints the thin edge highlight; `borderGlow` default 0.35.
  *    `spotlightSize` default 320. The static upstream border layer is replaced by the ring.
  *  - Reduced motion: no smoothing and no rAF loop; the highlight is painted synchronously on pointer/focus events.
  *    The loop also stops when the highlight has settled and while off-screen.
@@ -75,7 +75,7 @@ export function SpotlightCard({
   className,
   style,
   spotlightColor = "rgba(59, 99, 217, 0.12)",
-  glowColor = "#3b63d9",
+  glowColor = "#ea652b",
   intensity = 1,
   spotlightSize = 320,
   softness = 0.7,

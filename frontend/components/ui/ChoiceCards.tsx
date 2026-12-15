@@ -79,8 +79,8 @@ export function ChoiceCards<V extends string = string>({
             <span
               className={cx(
                 "flex h-full gap-3 rounded-xl bg-white p-4 pr-11 ring-1 ring-line transition hover:ring-ink-faint",
-                "peer-checked:bg-brand-50/60 peer-checked:ring-2 peer-checked:ring-brand-500 peer-checked:hover:ring-brand-500",
-                "peer-focus-visible:ring-2 peer-focus-visible:ring-brand-500 peer-focus-visible:ring-offset-2 peer-disabled:opacity-50",
+                "peer-checked:bg-tint peer-checked:ring-2 peer-checked:ring-ink peer-checked:hover:ring-ink",
+                "peer-focus-visible:ring-2 peer-focus-visible:ring-brand-700 peer-focus-visible:ring-offset-2 peer-disabled:opacity-50",
               )}
             >
               {o.icon && <span className="mt-0.5 shrink-0 text-brand-600 [&>svg]:h-5 [&>svg]:w-5">{o.icon}</span>}
@@ -94,7 +94,7 @@ export function ChoiceCards<V extends string = string>({
             </span>
             <span
               aria-hidden
-              className="pointer-events-none absolute right-3.5 top-4 h-5 w-5 rounded-full ring-1 ring-line-field peer-checked:bg-brand-600 peer-checked:ring-0"
+              className="pointer-events-none absolute right-3.5 top-4 h-5 w-5 rounded-full ring-1 ring-line-field peer-checked:bg-ink peer-checked:ring-0"
             />
             <Check aria-hidden className="pointer-events-none absolute right-3.5 top-4 h-5 w-5 p-1 text-white opacity-0 peer-checked:opacity-100" strokeWidth={3} />
           </label>

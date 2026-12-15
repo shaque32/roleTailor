@@ -34,15 +34,15 @@ export interface SelectProps<V extends string = string> {
 }
 
 const dot: Record<Tone, string> = {
-  neutral: "bg-slate-400",
-  blue: "bg-brand-500",
+  neutral: "bg-ink-faint",
+  blue: "bg-signal",
   green: "bg-emerald-500",
   amber: "bg-amber-500",
   red: "bg-red-500",
 };
 const pill: Record<Tone, string> = {
-  neutral: "bg-slate-100 text-slate-700 hover:bg-slate-200",
-  blue: "bg-brand-50 text-brand-700 hover:bg-brand-100",
+  neutral: "bg-tint text-ink-muted hover:bg-tint-strong",
+  blue: "bg-tint-strong text-ink hover:bg-[#cfe2ee]",
   green: "bg-emerald-50 text-emerald-700 hover:bg-emerald-100",
   amber: "bg-amber-50 text-amber-800 hover:bg-amber-100",
   red: "bg-red-50 text-red-700 hover:bg-red-100",
@@ -276,7 +276,7 @@ function Listbox<V extends string>({
           aria-labelledby={label ? labelId : undefined}
           aria-label={label ? undefined : ariaLabel}
           style={{ position: "fixed", top: pos.top, bottom: pos.bottom, left: pos.left, width: pos.width, maxHeight: pos.maxHeight }}
-          className="z-50 max-h-72 overflow-auto rounded-xl bg-white p-1 text-ink shadow-pop ring-1 ring-slate-900/10 animate-fade-in"
+          className="z-50 max-h-72 overflow-auto rounded-xl bg-white p-1 text-ink shadow-pop ring-1 ring-line animate-fade-in"
         >
           {options.map((o, i) => (
             <li
@@ -290,7 +290,7 @@ function Listbox<V extends string>({
               onClick={() => choose(i)}
               className={cx(
                 "flex min-h-[44px] cursor-pointer items-center gap-2.5 rounded-lg px-3 py-2",
-                i === active && "bg-brand-50",
+                i === active && "bg-tint",
                 o.disabled && "cursor-not-allowed opacity-50",
               )}
             >

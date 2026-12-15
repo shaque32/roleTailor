@@ -14,7 +14,7 @@ function Column({ title, icon: Icon, items }: { title: string; icon: LucideIcon;
   if (!items.length) return null;
   return (
     <div>
-      <h3 className="flex items-center gap-2 text-base font-semibold">
+      <h3 className="flex items-center gap-2 text-base font-medium">
         <Icon className="h-4 w-4 text-ink-muted" aria-hidden /> {title}
       </h3>
       <ul className="mt-2 divide-y divide-line text-sm text-ink-muted">
@@ -35,7 +35,7 @@ export function SimulationPanel({ feedback, score }: { feedback: HiringManagerFe
       <div className="space-y-6">
         <Alert tone="warning">This is an AI simulation, not a prediction of hiring outcomes.</Alert>
         <div className="flex flex-wrap items-center gap-3">
-          <span className="text-4xl font-semibold tabular-nums" aria-label={`Simulation score ${formatScore(overall)}`}>
+          <span className="text-4xl font-medium tracking-tight tabular-nums" aria-label={`Simulation score ${formatScore(overall)}`}>
             {formatScore(overall)}
           </span>
           {feedback && (

@@ -61,7 +61,7 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
 
   return (
     <>
-      <h1 className="text-3xl font-semibold tracking-tight">{mode === "login" ? "Welcome back" : "Create your account"}</h1>
+      <h1 className="text-3xl font-medium tracking-tightest sm:text-4xl">{mode === "login" ? "Welcome back" : "Create your account"}</h1>
       <p className="mt-2 text-sm text-ink-muted">
         {mode === "login" ? "Sign in to pick up where you left off." : "10 free tailored resumes. No card required."}
       </p>
@@ -87,14 +87,14 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
         {mode === "login" ? (
           <>
             New to RoleTailor?{" "}
-            <Link href="/register" className={cx("rounded font-medium text-brand-700 hover:underline", focusRing)}>
+            <Link href="/register" className={cx("rounded font-medium text-ink underline decoration-brand-500 decoration-2 underline-offset-4 hover:decoration-ink", focusRing)}>
               Create an account
             </Link>
           </>
         ) : (
           <>
             Already have an account?{" "}
-            <Link href="/login" className={cx("rounded font-medium text-brand-700 hover:underline", focusRing)}>
+            <Link href="/login" className={cx("rounded font-medium text-ink underline decoration-brand-500 decoration-2 underline-offset-4 hover:decoration-ink", focusRing)}>
               Sign in
             </Link>
           </>

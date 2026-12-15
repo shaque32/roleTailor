@@ -56,6 +56,8 @@ for (const [vpName, vpOpts] of Object.entries(VIEWPORTS)) {
   let ctx = await browser.newContext(vpOpts);
   let page = await ctx.newPage();
   attach(page);
+  await go(page, "/");
+  await shot(page, "00-landing");
   await go(page, "/login");
   await shot(page, "01-login");
   await go(page, "/register");

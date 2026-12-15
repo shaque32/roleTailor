@@ -64,7 +64,7 @@ export function Progress({
     <Card className="relative mb-8 overflow-hidden">
       <DotBackground fade />
       <div className={compact ? "relative px-5 py-5 sm:px-6" : "relative mx-auto max-w-md px-5 py-10 text-center"}>
-        <h2 className="text-lg font-semibold" aria-live="polite">
+        <h2 className="text-lg font-medium" aria-live="polite">
           {status === "queued" ? "Queued, starting shortly…" : iterating ? "Rewriting the selected changes…" : "Tailoring your resume…"}
         </h2>
         <p className="mt-1 text-sm text-ink-muted">Usually under a minute. You can leave this page; we&apos;ll keep going.</p>
@@ -92,7 +92,7 @@ export function Progress({
           )}
           <Link
             href="/dashboard"
-            className="inline-flex h-9 items-center rounded-lg px-3 text-sm text-ink-muted hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2"
+            className="inline-flex h-9 items-center rounded-lg px-3 text-sm text-ink-muted hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-700 focus-visible:ring-offset-2"
           >
             Back to tailored resumes
           </Link>

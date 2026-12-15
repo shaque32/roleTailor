@@ -4,8 +4,8 @@ import type { WorkflowStatus } from "@/lib/types";
 
 type Tone = "neutral" | "blue" | "brand" | "green" | "amber" | "red";
 const tones: Record<Tone, string> = {
-  neutral: "bg-slate-100 text-slate-700",
-  blue: "bg-brand-50 text-brand-700",
+  neutral: "bg-tint text-ink-muted",
+  blue: "bg-tint-strong text-ink",
   brand: "bg-brand-50 text-brand-700",
   green: "bg-emerald-50 text-emerald-700",
   amber: "bg-amber-50 text-amber-800",

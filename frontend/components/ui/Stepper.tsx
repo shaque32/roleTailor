@@ -35,8 +35,8 @@ export function Stepper({
         aria-hidden
         className={cx(
           "grid h-7 w-7 shrink-0 place-items-center rounded-full text-xs font-semibold",
-          done && "bg-brand-600 text-white",
-          active && "bg-white text-brand-700 ring-2 ring-brand-600",
+          done && "bg-ink text-white",
+          active && "bg-white text-ink ring-2 ring-ink",
           !done && !active && "bg-surface-sunken text-ink-muted",
         )}
       >
@@ -65,7 +65,7 @@ export function Stepper({
           <li key={s.id} aria-current={i === current ? "step" : undefined} className="flex gap-3">
             <div className="flex flex-col items-center">
               {marker(i)}
-              {i < steps.length - 1 && <span aria-hidden className={cx("my-1 w-0.5 flex-1 min-h-4", i < current ? "bg-brand-600" : "bg-line")} />}
+              {i < steps.length - 1 && <span aria-hidden className={cx("my-1 w-0.5 flex-1 min-h-4", i < current ? "bg-ink" : "bg-line")} />}
             </div>
             <div className={cx("pt-1", i < steps.length - 1 && "pb-3")}>{text(s, i)}</div>
           </li>
@@ -81,7 +81,7 @@ export function Stepper({
           <li key={s.id} aria-current={i === current ? "step" : undefined} className={cx("flex items-center gap-3", i < steps.length - 1 && "flex-1")}>
             {marker(i)}
             {text(s, i)}
-            {i < steps.length - 1 && <span aria-hidden className={cx("h-0.5 min-w-4 flex-1 rounded-full", i < current ? "bg-brand-600" : "bg-line")} />}
+            {i < steps.length - 1 && <span aria-hidden className={cx("h-0.5 min-w-4 flex-1 rounded-full", i < current ? "bg-ink" : "bg-line")} />}
           </li>
         ))}
       </ol>

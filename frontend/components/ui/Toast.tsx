@@ -52,7 +52,7 @@ export function ToastProvider({ children }: { children: React.ReactNode }) {
             <div
               key={t.id}
               className={cx(
-                "pointer-events-auto flex w-full max-w-sm items-start gap-3 rounded-xl border-0 bg-white px-4 py-3 text-sm shadow-pop ring-1 ring-slate-900/5 animate-pop-in",
+                "pointer-events-auto flex w-full max-w-sm items-start gap-3 rounded-xl border-0 bg-white px-4 py-3 text-sm shadow-pop ring-1 ring-line animate-pop-in",
               )}
             >
               <Icon className={cx("mt-0.5 h-4 w-4 shrink-0", t.tone === "success" ? "text-emerald-600" : t.tone === "error" ? "text-red-600" : "text-brand-600")} aria-hidden />

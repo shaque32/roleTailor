@@ -45,7 +45,7 @@ export function Dialog({
       onMouseDown={(e) => e.button === 0 && e.target === e.currentTarget && onClose()}
       aria-labelledby={titleId}
       className={cx(
-        "w-full max-w-none rounded-2xl rounded-b-none border-0 bg-white p-0 shadow-pop backdrop:bg-slate-900/50 open:animate-pop-in",
+        "w-full max-w-none rounded-2xl rounded-b-none border-0 bg-white p-0 shadow-pop backdrop:bg-[#0c0e32]/50 open:animate-pop-in",
         "mb-0 mt-auto max-h-[90dvh] overflow-y-auto",
         "sm:mb-auto sm:w-[calc(100%-2rem)] sm:rounded-b-2xl",
         sizes[size],
@@ -54,7 +54,7 @@ export function Dialog({
       {open && (
         <div className="p-6 sm:p-7">
           <div className="flex items-start justify-between gap-4">
-            <h2 id={titleId} className="text-lg font-semibold text-ink">
+            <h2 id={titleId} className="text-lg font-medium text-ink">
               {title}
             </h2>
             <IconButton label="Close" size="sm" onClick={onClose} className="-mr-2 -mt-1">

@@ -15,15 +15,15 @@ export function EmptyState({
   secondaryAction?: React.ReactNode;
 }) {
   return (
-    <div className="relative overflow-hidden rounded-2xl bg-white px-6 py-16 shadow-card ring-1 ring-slate-900/5">
+    <div className="relative overflow-hidden rounded-2xl bg-white px-6 py-16 ring-1 ring-line">
       <DotBackground fade />
       <div className="relative flex flex-col items-center text-center">
         {Icon && (
-          <div className="mb-5 grid h-14 w-14 place-items-center rounded-2xl bg-brand-50 text-brand-600">
+          <div className="mb-5 grid h-14 w-14 place-items-center rounded-2xl bg-tint text-ink">
             <Icon className="h-7 w-7" aria-hidden />
           </div>
         )}
-        <h2 className="text-xl font-semibold text-ink">{title}</h2>
+        <h2 className="text-xl font-medium text-ink">{title}</h2>
         {description && <p className="mt-2 max-w-md text-sm text-ink-muted">{description}</p>}
         {(action || secondaryAction) && (
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">

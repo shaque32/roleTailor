@@ -3,7 +3,7 @@ import { Badge } from "./Badge";
 
 function tone(n: number) {
   if (n >= 75) return "bg-emerald-500";
-  if (n >= 50) return "bg-brand-500";
+  if (n >= 50) return "bg-signal";
   return "bg-amber-500";
 }
 
@@ -70,11 +70,11 @@ export function ScoreRing({ value, label, size = 88 }: { value: number | null | 
   const v = value === null || value === undefined ? 0 : Math.max(0, Math.min(100, Number(value)));
   const r = (size - 10) / 2;
   const c = 2 * Math.PI * r;
-  const stroke = v >= 75 ? "#10b981" : v >= 50 ? "#3b63d9" : "#f59e0b";
+  const stroke = v >= 75 ? "#10b981" : v >= 50 ? "#3f6fd1" : "#f59e0b";
   return (
     <div className="flex flex-col items-center gap-1" role="img" aria-label={`${label}: ${formatScore(value)} out of 100`}>
       <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} aria-hidden>
-        <circle cx={size / 2} cy={size / 2} r={r} stroke="#e5e9f0" strokeWidth="10" fill="none" />
+        <circle cx={size / 2} cy={size / 2} r={r} stroke="#e2e2e8" strokeWidth="10" fill="none" />
         <circle
           cx={size / 2}
           cy={size / 2}

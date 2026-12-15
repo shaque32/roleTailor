@@ -3,7 +3,7 @@ import { cx } from "@/lib/format";
 export function Skeleton({ className }: { className?: string }) {
   return (
     <div
-      className={cx("animate-shimmer rounded-lg bg-[linear-gradient(90deg,#eef1f6_25%,#f8f9fc_50%,#eef1f6_75%)] bg-[length:200%_100%]", className ?? "h-4 w-full")}
+      className={cx("animate-shimmer rounded-lg bg-[linear-gradient(90deg,#eef5f9_25%,#f7fafc_50%,#eef5f9_75%)] bg-[length:200%_100%]", className ?? "h-4 w-full")}
       aria-hidden
     />
   );

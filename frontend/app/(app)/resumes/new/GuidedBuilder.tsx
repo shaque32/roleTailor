@@ -132,7 +132,7 @@ export function GuidedBuilder() {
       <div className="space-y-6">
         <Card as="section" aria-labelledby="about-you">
           <CardBody className="space-y-5">
-            <h2 id="about-you" className="text-lg font-semibold">
+            <h2 id="about-you" className="text-lg font-medium">
               About you
             </h2>
             <div className="grid gap-4 sm:grid-cols-2">
@@ -173,7 +173,7 @@ export function GuidedBuilder() {
                     </div>
                   ) : (
                     <div className="flex items-center gap-1">
-                      <h2 id={`sec-${si}`} tabIndex={-1} className={cx("min-w-0 break-words rounded text-lg font-semibold", focusRing)}>
+                      <h2 id={`sec-${si}`} tabIndex={-1} className={cx("min-w-0 break-words rounded text-lg font-medium", focusRing)}>
                         {s.title}
                       </h2>
                       <IconButton label="Rename section" size="sm" onClick={() => setRenamingKey(s.key)}>
@@ -247,7 +247,7 @@ export function GuidedBuilder() {
 
         <div className="sticky bottom-20 z-30 space-y-3 md:bottom-4">
           {error && <Alert tone="error">{error}</Alert>}
-          <div className="flex gap-3 rounded-xl bg-white p-3 shadow-pop ring-1 ring-slate-900/5">
+          <div className="flex gap-3 rounded-xl bg-white p-3 shadow-pop ring-1 ring-line">
             <Button type="submit" loading={busy}>
               Create resume
             </Button>
